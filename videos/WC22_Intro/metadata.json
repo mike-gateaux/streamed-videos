@@ -1,0 +1,16 @@
+{
+    "videoKey": "WC22_Intro",
+    "width": 1020,
+    "height": 573,
+    "frames": 24,
+    "colors": 256,
+    "totalFrames": 361,
+    "duration": 15.041666666666666,
+    "bytesPerFrame": 585228,
+    "totalSize": 24444649,
+    "mp4Size": 211267308,
+    "chunks": [
+        "chunk1.bin",
+        "chunk2.bin"
+    ]
+}
